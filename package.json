@@ -1,0 +1,16 @@
+{
+  "name": "fluxgeo",
+  "version": "1.0.0",
+  "description": "FluxGeo — Self-hosted IP geolocation microservice for FluxFind",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "geoip-lite": "^2.0.3"
+  },
+  "devDependencies": {
+    "@vercel/node": "^4.0.0",
+    "vercel": "^54.18.7"
+  }
+}
